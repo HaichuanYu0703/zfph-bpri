@@ -1,0 +1,15 @@
+# Raw data (on external drive)
+/Volumes/Elements/
+
+# Output caches
+outputs/cache/*.csv
+outputs/cache/zfph_bpri/*.csv
+
+# OS files
+.DS_Store
+__MACOSX/
+
+# R files
+.RData
+.Rhistory
+*.Rproj
